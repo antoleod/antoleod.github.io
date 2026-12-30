@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doblr Privacy Policy | Oryxen Labs</title>
+  <meta name="description" content="Privacy Policy for Doblr, the Android location simulator by Oryxen Labs: what stays on the phone and what the map services receive.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://oryxen.cloud/doblr-privacy.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .legal-page {
+      padding-top: calc(var(--header-h) + 4rem);
+      padding-bottom: 5rem;
+    }
+    .legal-page__inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .legal-page h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -.035em;
+      margin-bottom: .75rem;
+    }
+    .legal-page__updated {
+      font-family: var(--font-mono);
+      font-size: .8rem;
+      color: var(--text-3);
+      margin-bottom: 3rem;
+      display: block;
+    }
+    .legal-page h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 2.5rem 0 .75rem;
+      color: var(--text);
+    }
+    .legal-page p,
+    .legal-page li {
+      font-size: .9875rem;
+      color: var(--text-2);
+      line-height: 1.8;
+      margin-bottom: .75rem;
+    }
+    .legal-page ul {
+      list-style: disc;
+      padding-left: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .legal-page a {
+      color: var(--primary-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .legal-page a:hover { color: var(--accent-light); }
+    .legal-divider {
+      border: none;
+      border-top: 1px solid var(--card-border);
+      margin: 3rem 0;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      font-size: .875rem;
+      font-weight: 600;
+      color: var(--text-2);
+      margin-bottom: 3rem;
+      transition: color var(--t);
+    }
+    .back-link:hover { color: var(--primary-light); }
+  </style>
+</head>
+
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="/" class="nav__logo" aria-label="Oryxen Labs — home">
+        <span class="nav__logo-mark">ORYXEN</span><span class="nav__logo-sep">/</span><span>Labs</span>
+      </a>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle colour theme" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <a href="/" class="btn btn--ghost btn--sm">← Back to Home</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="legal-page container" id="main" tabindex="-1">
+    <div class="legal-page__inner">
+
+      <h1>Doblr Privacy Policy</h1>
+      <span class="legal-page__updated">Last updated: December 29, 2026</span>
+
+      <p>This policy covers Doblr (com.doblr.app), an Android app by Oryxen Labs that simulates the phone's location so developers can test their own apps. We run no server for Doblr and receive no data from it. To draw maps, find places and plan routes, the app asks public map services directly; section 3 lists them and what each one gets.</p>
+
+      <hr class="legal-divider">
+
+      <h2>1. Who we are</h2>
+      <p>Oryxen Labs is an independent developer studio based in Belgium, EU. Contact: <a href="mailto:jdioses@outlook.be">jdioses@outlook.be</a>.</p>
+
+      <h2>2. Data we collect</h2>
+      <p>None. Doblr has no accounts, no ads and no analytics or tracking.</p>
+
+      <h2>3. What the app sends to map services</h2>
+      <p>Each request goes straight from your phone to the service. Like any internet request, it shows the service your IP address, and it also carries the name of the app. If the place you search around, or the start of a route, is where you really are, the service receives those coordinates.</p>
+      <ul>
+        <li><strong>OpenStreetMap:</strong> the area of the map you are looking at.</li>
+        <li><strong>Photon (komoot) and Nominatim (OpenStreetMap):</strong> the text you search for, also while you are typing it, the position of the map on screen so that nearby results come first, and the coordinates of a point you choose, to show its street name.</li>
+        <li><strong>routing.openstreetmap.de and BRouter:</strong> the stops of the route, to plan it along real streets or railways.</li>
+        <li><strong>Overpass (OpenStreetMap):</strong> points along the route, to find its traffic lights and stop signs.</li>
+        <li><strong>TomTom (only if you enter your own TomTom key):</strong> your key, the text you search for with the position of the map, and the start and end of car routes, for live traffic.</li>
+        <li><strong>Mapsforge:</strong> the name of the offline map you download.</li>
+      </ul>
+      <p>These services follow their own privacy policies. If you have downloaded an offline map, the phone draws it and requests nothing from OpenStreetMap when there is no connection, or always if you choose so in the app's settings.</p>
+
+      <h2>4. Permissions and what they are for</h2>
+      <ul>
+        <li><strong>Location (optional):</strong> to centre the map where you are and to record a real trip when you start a recording. The app keeps working in the background only while a simulation, a schedule or a recording is running, with a notification on screen.</li>
+        <li><strong>Mock location:</strong> to give Android the simulated position. You choose the app for this in Developer options.</li>
+        <li><strong>Notifications:</strong> to show the running simulation and its controls.</li>
+        <li><strong>Display over other apps (optional):</strong> for the floating joystick.</li>
+        <li><strong>Internet and network state:</strong> for the map services above and to know when there is no connection.</li>
+        <li><strong>Wake lock and foreground service:</strong> so that a simulation keeps running with the screen off.</li>
+      </ul>
+
+      <h2>5. What stays on your phone</h2>
+      <p>Saved places, routes and schedules, recorded trips, the reports of the last simulations, recent searches, downloaded maps, settings and your TomTom key are kept in the app's own storage on the phone. Android's cloud backup is turned off for the app. A backup, a report or a GPX file leaves the app only when you export it, and you decide where to save it.</p>
+
+      <h2>6. Keeping and deleting data</h2>
+      <p>You can delete places, routes and maps inside the app. Uninstalling Doblr removes everything it stored. Files you exported stay where you saved them until you delete them. We hold no copy.</p>
+
+      <h2>7. Security</h2>
+      <p>All connections are encrypted (HTTPS). You can withdraw any permission in Android settings.</p>
+
+      <h2>8. Your rights (GDPR)</h2>
+      <p>Doblr sends us no personal data. If you write to us by email, we use your message only to answer you, and you can ask us to see, correct or delete it. You can also complain to your national data protection authority.</p>
+
+      <h2>9. Children</h2>
+      <p>Doblr is a tool for app developers and is not directed at children. We collect no data from anyone.</p>
+
+      <h2>10. Changes to this policy</h2>
+      <p>If Doblr changes how it handles data, we will update this page and its date before releasing that version.</p>
+
+    </div>
+  </main>
+
+  <footer style="border-top:1px solid var(--card-border);padding:2rem 0;text-align:center">
+    <div class="container">
+      <p style="font-size:.875rem;color:var(--text-3)">© 2024–2026 Oryxen Labs · <a href="/privacy.html" style="color:var(--text-3)">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Theme toggle
+    const THEME_KEY = 'oryxen-theme';
+    const root = document.documentElement;
+    const stored = localStorage.getItem(THEME_KEY);
+    if (stored) root.setAttribute('data-theme', stored === 'light' ? 'light' : 'dark');
+    const btn = document.getElementById('theme-toggle');
+    if (btn) btn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem(THEME_KEY, next);
+    });
+    // Header scroll
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => header?.classList.toggle('scrolled', window.scrollY > 20), { passive: true });
+  </script>
+</body>
+
+</html>

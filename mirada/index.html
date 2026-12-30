@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirada — steer with your nose</title>
+<meta name="description" content="A small game you steer with your nose or by tilting your phone. The camera image never leaves your device.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<canvas id="stage"></canvas>
+<video id="cam" playsinline muted hidden></video>
+<header><a href="/">Oryxen</a><span id="hud"></span><button id="logOpen" class="ghost">Log</button></header>
+<div id="target" hidden></div>
+<section id="logBox" hidden>
+  <textarea id="logText" readonly aria-label="Diagnostic log"></textarea>
+  <button id="logCopy">Copy log</button>
+  <button id="logClose" class="ghost">Close</button>
+</section>
+<main id="panel">
+  <h1>Mirada</h1>
+  <p id="msg">Collect the stars. The ball goes where your nose points: look at a star and turn your head a little towards it. Tap to recentre. The camera image stays on your phone.</p>
+  <button id="nose">Play with my nose</button>
+  <button id="tilt" class="ghost">Play by tilting</button>
+</main>
+<script type="module" src="game.js?v=8"></script>
+</body>
+</html>

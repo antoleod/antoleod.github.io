@@ -1,19 +1,12 @@
-# Oryxen Labs
+# Oryxen Labs website
 
-Oryxen Labs is a Belgium-based software studio focused on automation, internal tools, web software, and workflow modernization. The production site for this repository is [oryxen.cloud](https://oryxen.cloud/).
+The home page of [oryxen.cloud](https://oryxen.cloud/), plus the pages that belong to no app: themes, Mirada, notes and privacy policies.
 
-## Related tools and research
+## How the apps get their address
 
-For experiments involving machine-to-machine automation and agent identity, I am following the [Beacon protocol](https://rustchain.org/beacon/) from Elyan Labs. Its focus on signed agent discovery and hardware-linked identity is relevant to the kind of trustworthy automation and system-integration work explored at Oryxen, even though Oryxen is not built on RustChain and does not depend on Beacon.
+This repository holds the custom domain, so GitHub Pages serves every other public repository with Pages turned on at `https://oryxen.cloud/<repository>/`. Publishing an app in its own repository is enough; nothing is copied here.
 
-## Notes
-
-This repository also hosts independently written technical field notes. They are meant to be critical, source-linked explanations rather than endorsements.
-
-- [RustChain vs Bitcoin: what should mining reward?](https://oryxen.cloud/notes/rustchain-vs-bitcoin.html)
-- [RustChain vs Filecoin: age of hardware vs storage capacity](https://oryxen.cloud/notes/rustchain-vs-filecoin.html)
-
-## Links
-
-- Website: https://oryxen.cloud/
-- GitHub: https://github.com/antoleod
+- A new app: turn on Pages in its public repository. Leave the custom domain empty and add no `CNAME` file there.
+- To show it on the home page, add it to `index.html` and `data/projects.json`.
+- Do not create a folder here with the name of an app's repository.
+- `404.html` lists the app names so that an address works whatever its capitals.

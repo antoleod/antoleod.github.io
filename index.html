@@ -1,16 +1,514 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Oryxen Labs</title>
-    <link rel="canonical" href="https://oryxen.cloud/" />
-    <script>
-      location.replace('https://oryxen.cloud/' + location.search + location.hash);
-    </script>
-    <noscript><meta http-equiv="refresh" content="0; url=https://oryxen.cloud/" /></noscript>
-  </head>
-  <body>
-    <a href="https://oryxen.cloud/">Continue to oryxen.cloud</a>
-  </body>
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Oryxen Labs: apps, games and tools you can open right now</title>
+  <meta name="description" content="Oryxen Labs is a small software studio in Belgium. Its apps, games and tools open in your browser, with nothing to install.">
+  <meta name="author" content="Oryxen Labs">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://oryxen.cloud/">
+
+  <meta property="og:title" content="Oryxen Labs: apps, games and tools you can open right now">
+  <meta property="og:description" content="Oryxen Labs is a small software studio in Belgium. Its apps, games and tools open in your browser, with nothing to install.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oryxen.cloud/">
+  <meta property="og:image" content="https://oryxen.cloud/assets/og-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A phone showing the Oryxen Labs apps">
+  <meta property="og:site_name" content="Oryxen Labs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@oryxenlabs">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <meta name="theme-color" content="#93d1f0">
+  <meta name="application-name" content="Oryxen Labs">
+  <meta name="apple-mobile-web-app-title" content="Oryxen">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="preload" href="assets/fonts/funnel-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/funnel-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/home.css?v=9">
+  <!-- Same saved choice as the other pages; runs before paint so the colours do not flash. -->
+  <script>(function(){var t;try{t=localStorage.getItem('oryxen-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')})()</script>
+
+  <!-- ── JSON-LD: Organization ── -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://oryxen.cloud/#organization",
+      "name": "Oryxen Labs",
+      "url": "https://oryxen.cloud",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://oryxen.cloud/assets/logo.png",
+        "width": 200,
+        "height": 200
+      },
+      "description": "Belgium-based software studio making web apps, automation tools, games and phone themes.",
+      "foundingDate": "2024",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Belgium",
+        "addressCountry": "BE"
+      },
+      "areaServed": "Worldwide",
+      "knowsLanguage": ["en"],
+      "sameAs": [
+        "https://github.com/antoleod"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "jdioses@outlook.be",
+        "contactType": "customer support",
+        "availableLanguage": ["English"]
+      }
+    }
+  </script>
+
+  <!-- ── JSON-LD: WebSite ── -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://oryxen.cloud/#website",
+      "name": "Oryxen Labs",
+      "url": "https://oryxen.cloud",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://oryxen.cloud/#organization"
+      }
+    }
+  </script>
+
+  <!-- ── JSON-LD: SoftwareApplications ── -->
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Recreo",
+    "url": "https://oryxen.cloud/Recreo/",
+    "description": "More than 50 games for family and friends. Play on one screen, or join a room from several with the TV as the big one.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Flowlyne",
+    "url": "https://oryxen.cloud/Flowlyne/",
+    "description": "Connect the matching colours and fill the board. 2,000 levels, a daily challenge and an endless mode.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LETRIQ",
+    "url": "https://oryxen.cloud/LETRIQ/",
+    "description": "Word searches and memory puzzles in 24 languages, with the same daily challenge for everyone.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "NumberSnipe",
+    "url": "https://oryxen.cloud/NumberSnipe/",
+    "description": "Find the target number before the clock does. Play solo, against the computer or with family.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Casalu",
+    "url": "https://oryxen.cloud/casalu/",
+    "description": "A dolls’ house for children: dress the characters, move the furniture and make up stories. Turn the phone sideways to play.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LénaLand",
+    "url": "https://oryxen.cloud/lenaland",
+    "description": "Lessons, quizzes and mini-games for primary school children, in four languages.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Mirada",
+    "url": "https://oryxen.cloud/mirada/parpadeo.html",
+    "description": "You blink and the ball jumps. It uses the front camera, and the image stays on your phone.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Oryxen PDF",
+    "url": "https://oryxen.cloud/Acrobat/",
+    "description": "Open a PDF, merge or split it, or make one from your photos.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Wash",
+    "url": "https://oryxen.cloud/wash/",
+    "description": "Hides names, emails and card numbers before you paste text into an AI, then puts them back. Nothing leaves your browser.",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MyKit",
+    "url": "https://oryxen.cloud/mykit/",
+    "description": "Notes, scans, spending and files in one private place. You can try it as a guest.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Pulse",
+    "url": "https://oryxen.cloud/pulse",
+    "description": "A music player organised by mood and tempo, from sleep to gym.",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Pilot",
+    "url": "https://oryxen.cloud/pilot/",
+    "description": "Compares and merges spreadsheets. It finds added, changed and duplicate rows, then exports an Excel file.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Bot",
+    "url": "https://oryxen.cloud/bot/",
+    "description": "An assistant inside ServiceNow. It drafts emails, writes work notes, sets reminders and fills PDF forms from the open ticket.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@id": "https://oryxen.cloud/#organization"
+    }
+  }
+]
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="hero" id="hero" data-look="calado">
+    <header class="top wrap">
+      <a class="brand" href="/" aria-label="Oryxen Labs, home"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#6d28d9"/><circle cx="50" cy="50" r="26" fill="none" stroke="#fff" stroke-width="8.5"/><path d="M40 64 60 36" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Oryxen Labs</span></a>
+      <nav aria-label="Main">
+        <a href="#products">Apps</a>
+        <a href="#work">Themes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="mode" id="mode" aria-label="Switch between light and dark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+    </header>
+
+    <main id="main" class="wrap hero__in" tabindex="-1">
+      <div class="hero__text">
+        <h1>Apps and tools you can open right now.</h1>
+        <p>Oryxen Labs is a small software studio in Belgium. Choose an app on the phone and it starts. There is nothing to install.</p>
+        <div class="acts">
+          <a class="btn" href="#products">See all the apps</a>
+          <a class="btn btn--line" href="#process">Start a project</a>
+        </div>
+      </div>
+
+      <div class="phone" id="phone">
+        <div class="phone__screen">
+          <img class="phone__wall" id="wall" src="themes/img/calado/fondo-inicio.webp" alt="" width="720" height="1560">
+          <div class="phone__home" id="springboard">
+            <p class="clock" id="clock" aria-hidden="true"></p>
+            <ul>
+              <li><a href="/Recreo/" data-app="Recreo"><img src="assets/icons/recreo.webp" alt="" width="64" height="64"><span>Recreo</span></a></li>
+              <li><a href="Flowlyne/" data-app="Flowlyne"><img src="assets/icons/flowlyne.webp" alt="" width="64" height="64"><span>Flowlyne</span></a></li>
+              <li><a href="/LETRIQ/" data-app="LETRIQ"><img src="assets/icons/letriq.webp" alt="" width="64" height="64"><span>LETRIQ</span></a></li>
+              <li><a href="/NumberSnipe/" data-app="NumberSnipe"><img src="assets/icons/numbersnipe.webp" alt="" width="64" height="64"><span>NumberSnipe</span></a></li>
+              <li><a href="lenaland/" data-app="LénaLand"><img src="assets/icons/lenaland.webp" alt="" width="64" height="64"><span>LénaLand</span></a></li>
+              <li><a href="pulse/" data-app="Pulse"><img src="assets/icons/pulse.webp" alt="" width="64" height="64"><span>Pulse</span></a></li>
+              <li><a href="/Acrobat/" data-app="Oryxen PDF"><img src="assets/icons/pdf.webp" alt="" width="64" height="64"><span>Oryxen PDF</span></a></li>
+              <li><a href="wash/" data-app="Wash"><img src="wash/src/assets/favicon.svg" alt="" width="64" height="64"><span>Wash</span></a></li>
+              <li><a href="mykit/" data-app="MyKit"><img src="assets/icons/mykit.webp" alt="" width="64" height="64"><span>MyKit</span></a></li>
+            </ul>
+          </div>
+          <div class="phone__app" id="app" hidden></div>
+        </div>
+      </div>
+
+      <div class="hero__below">
+        <fieldset class="looks" id="looks">
+          <legend>Change the phone theme</legend>
+          <div>
+            <label><input type="radio" name="look" value="calado" checked><img src="themes/img/calado/fondo-inicio.webp" alt="" width="44" height="44"><span>Calado</span></label>
+            <label><input type="radio" name="look" value="telar"><img src="themes/img/telar/fondo-inicio.webp" alt="" width="44" height="44"><span>Telar</span></label>
+            <label><input type="radio" name="look" value="chicha"><img src="themes/img/chicha/fondo-inicio.webp" alt="" width="44" height="44"><span>Chicha</span></label>
+            <label><input type="radio" name="look" value="disquete"><img src="themes/img/disquete/fondo-inicio.webp" alt="" width="44" height="44"><span>Disquete</span></label>
+            <label><input type="radio" name="look" value="lluvia"><img src="themes/img/lluvia/fondo-inicio.webp" alt="" width="44" height="44"><span>Lluvia</span></label>
+            <label><input type="radio" name="look" value="patente"><img src="themes/img/patente/fondo-inicio.webp" alt="" width="44" height="44"><span>Patente</span></label>
+            <label><input type="radio" name="look" value="capsula"><img src="themes/img/capsula/fondo-inicio.webp" alt="" width="44" height="44"><span>Cápsula</span></label>
+            <label><input type="radio" name="look" value="cuarzo"><img src="themes/img/cuarzo/fondo-inicio.webp" alt="" width="44" height="44"><span>Cuarzo</span></label>
+          </div>
+        </fieldset>
+        <p class="running" id="running" hidden>
+          <span><strong id="running-name"></strong> is running on the phone.</span>
+          <button type="button" class="btn" id="go-home">Close app</button>
+          <a class="btn btn--line" id="go-full" href="#">Open full screen</a>
+        </p>
+      </div>
+    </main>
+    <svg class="hill" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C230-20 420 10 700 80s520 70 740-20V220H0Z"/></svg>
+  </div>
+
+  <section class="wrap part" id="products">
+    <h2>Games and learning</h2>
+    <ul class="apps" id="apps-play"></ul>
+    <h2>Everyday tools</h2>
+    <ul class="apps" id="apps-tools"></ul>
+    <noscript><p>The app list needs JavaScript. Every app is also linked at the bottom of the page.</p></noscript>
+  </section>
+
+  <section class="part themes" id="work">
+    <div class="wrap">
+      <div class="lead">
+        <h2>Phone themes drawn from scratch</h2>
+        <div>
+          <p>Eight icon collections for Android, Samsung and Huawei phones, with 16 icons each so far. They are still a preview, and the wallpapers are free to download.</p>
+          <a class="btn" href="themes/">Try the themes</a>
+        </div>
+      </div>
+      <ul class="lookbook">
+          <li><a class="look look--calado" href="themes/#calado">
+            <span class="look__text"><strong>Calado</strong><span>Layers of cut paper with real openings.</span></span>
+            <img src="themes/img/calado/inicio.webp" alt="Calado home screen with its icons" width="720" height="1560" loading="lazy">
+          </a></li>
+          <li><a class="look look--telar" href="themes/#telar">
+            <span class="look__text"><strong>Telar</strong><span>Icons woven like small pieces of cloth.</span></span>
+            <img src="themes/img/telar/inicio.webp" alt="Telar home screen with its icons" width="720" height="1560" loading="lazy">
+          </a></li>
+          <li><a class="look look--chicha" href="themes/#chicha">
+            <span class="look__text"><strong>Chicha</strong><span>Neon inks from Peruvian posters.</span></span>
+            <img src="themes/img/chicha/inicio.webp" alt="Chicha home screen with its icons" width="720" height="1560" loading="lazy">
+          </a></li>
+          <li><a class="look look--disquete" href="themes/#disquete">
+            <span class="look__text"><strong>Disquete</strong><span>A 1990s desktop, pixel by pixel.</span></span>
+            <img src="themes/img/disquete/inicio.webp" alt="Disquete home screen with its icons" width="720" height="1560" loading="lazy">
+          </a></li>
+          <li><a class="look look--lluvia" href="themes/#lluvia">
+            <span class="look__text"><strong>Lluvia</strong><span>Green code falling down a black screen.</span></span>
+            <img src="themes/img/lluvia/inicio.webp" alt="Lluvia home screen with its icons" width="720" height="1560" loading="lazy">
+          </a></li>
+          <li><a class="look look--patente" href="themes/#patente">
+            <span class="look__text"><strong>Patente</strong><span>Every app drawn as a 1920s invention.</span></span>
+            <img src="themes/img/patente/inicio.webp" alt="Patente home screen with its icons" width="720" height="1560" loading="lazy">
+          </a></li>
+          <li><a class="look look--capsula" href="themes/#capsula">
+            <span class="look__text"><strong>Cápsula</strong><span>Plastic televisions from the space age.</span></span>
+            <img src="themes/img/capsula/inicio.webp" alt="Cápsula home screen with its icons" width="720" height="1560" loading="lazy">
+          </a></li>
+          <li><a class="look look--cuarzo" href="themes/#cuarzo">
+            <span class="look__text"><strong>Cuarzo</strong><span>Dark ink on a 1980s digital watch.</span></span>
+            <img src="themes/img/cuarzo/inicio.webp" alt="Cuarzo home screen with its icons" width="720" height="1560" loading="lazy">
+          </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap part" id="process">
+    <div class="lead">
+      <h2>Need something built?</h2>
+      <p>You talk directly to the person who writes the code. Typical projects take 4 to 8 weeks, on the web or on Android.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Discover</h3><p>One call to understand the problem, then a clear proposal before any code is written.</p></li>
+      <li><h3>Build</h3><p>You see working software every week, and can change direction while it is still cheap.</p></li>
+      <li><h3>Launch</h3><p>We deploy it, document it and stay available for support afterwards.</p></li>
+    </ol>
+  </section>
+
+  <section class="talk" id="contact">
+    <div class="wrap">
+      <h2>Tell us what you need</h2>
+      <p>Describe the problem in a few lines. We reply within 24 hours.</p>
+      <div class="acts">
+        <a class="btn" href="mailto:jdioses@outlook.be?subject=New%20project">Write an email</a>
+        <button type="button" class="copy" id="copy-email" data-email="jdioses@outlook.be" title="Copy the address" aria-live="polite">jdioses@outlook.be</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="/"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#6d28d9"/><circle cx="50" cy="50" r="26" fill="none" stroke="#fff" stroke-width="8.5"/><path d="M40 64 60 36" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Oryxen Labs</span></a>
+        <p>A small software studio in Belgium.</p>
+        <p>© 2024–2026 Oryxen Labs</p>
+      </div>
+      <div>
+        <h3>Games and learning</h3>
+        <ul>
+          <li><a href="/Recreo/">Recreo</a></li>
+          <li><a href="/Flowlyne/">Flowlyne</a></li>
+          <li><a href="/LETRIQ/">LETRIQ</a></li>
+          <li><a href="/NumberSnipe/">NumberSnipe</a></li>
+          <li><a href="/casalu/">Casalu</a></li>
+          <li><a href="/lenaland">LénaLand</a></li>
+          <li><a href="/mirada/parpadeo.html">Mirada</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Everyday tools</h3>
+        <ul>
+          <li><a href="/Acrobat/">Oryxen PDF</a></li>
+          <li><a href="/wash/">Wash</a></li>
+          <li><a href="/mykit/">MyKit</a></li>
+          <li><a href="/pulse">Pulse</a></li>
+          <li><a href="/pilot/">Pilot</a></li>
+          <li><a href="/bot/">Bot</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>The studio</h3>
+        <ul>
+          <li><a href="themes/">Themes</a></li>
+          <li><a href="pitch.html">About the studio</a></li>
+          <li><a href="https://github.com/antoleod" rel="noopener">GitHub</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/home.js?v=9" defer></script>
+  <script>
+    if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+  </script>
+</body>
+
 </html>

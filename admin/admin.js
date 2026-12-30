@@ -433,7 +433,7 @@ function saveProduct() {
   };
 
   const idx = currentData.products.findIndex(p => p.id === id);
-  if (idx >= 0) currentData.products[idx] = product;
+  if (idx >= 0) currentData.products[idx] = { ...currentData.products[idx], ...product }; // keeps fields this form does not show (icon image, screenshot, group)
   else currentData.products.push(product);
 
   saveData();

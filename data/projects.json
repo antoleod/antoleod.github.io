@@ -1,58 +1,237 @@
 {
   "products": [
     {
-      "id": "mykit",
+      "id": "recreo",
       "status": "Live",
-      "icon": "🧰",
-      "iconImg": "https://oryxen.cloud/mykit/favicon.ico",
-      "title": "MyKit",
-      "description": "Your personal developer toolkit. Snippets, shortcuts, and utilities — always at hand, always offline-ready.",
-      "tags": ["Developer Tools", "PWA", "Offline-first", "JavaScript"],
-      "url": "https://oryxen.cloud/mykit/",
-      "ariaLabel": "Visit MyKit — Developer Toolkit"
+      "icon": "❄️",
+      "iconImg": "recreo/icon-192.png",
+      "title": "Recreo",
+      "description": "More than 50 games for family and friends. Play on one screen, or join a room from several with the TV as the big one.",
+      "tags": [
+        "Games",
+        "Family",
+        "Multiplayer"
+      ],
+      "url": "https://oryxen.cloud/Recreo/",
+      "ariaLabel": "Play Recreo, games for family and friends",
+      "group": "play",
+      "shot": "assets/apps/recreo.webp"
+    },
+    {
+      "id": "flowlyne",
+      "status": "Live",
+      "icon": "🎮",
+      "iconImg": "Flowlyne/apple-touch-icon.png",
+      "title": "Flowlyne",
+      "description": "Connect the matching colours and fill the board. 2,000 levels, a daily challenge and an endless mode.",
+      "tags": [
+        "Game",
+        "Puzzle",
+        "Offline"
+      ],
+      "url": "https://oryxen.cloud/Flowlyne/",
+      "ariaLabel": "Play Flowlyne, the colour puzzle",
+      "group": "play",
+      "shot": "assets/apps/flowlyne.webp"
+    },
+    {
+      "id": "letriq",
+      "status": "Live",
+      "icon": "🔤",
+      "iconImg": "assets/icons/letriq.webp",
+      "title": "LETRIQ",
+      "description": "Word searches and memory puzzles in 24 languages, with the same daily challenge for everyone.",
+      "tags": [
+        "Game",
+        "Words"
+      ],
+      "url": "https://oryxen.cloud/LETRIQ/",
+      "ariaLabel": "Play LETRIQ, word and memory puzzles",
+      "group": "play",
+      "shot": "assets/apps/letriq.webp"
+    },
+    {
+      "id": "numbersnipe",
+      "status": "Live",
+      "icon": "🎯",
+      "iconImg": "assets/icons/numbersnipe.webp",
+      "title": "NumberSnipe",
+      "description": "Find the target number before the clock does. Play solo, against the computer or with family.",
+      "tags": [
+        "Game",
+        "Numbers"
+      ],
+      "url": "https://oryxen.cloud/NumberSnipe/",
+      "ariaLabel": "Play NumberSnipe, the number hunt",
+      "group": "play",
+      "shot": "assets/apps/numbersnipe.webp"
+    },
+    {
+      "id": "casalu",
+      "status": "Early version",
+      "icon": "🏠",
+      "iconImg": "assets/icons/casalu.webp",
+      "title": "Casalu",
+      "description": "A dolls’ house for children: dress the characters, move the furniture and make up stories. Turn the phone sideways to play.",
+      "tags": [
+        "Kids",
+        "Game"
+      ],
+      "url": "https://oryxen.cloud/casalu/",
+      "ariaLabel": "Play Casalu, the dolls’ house for children",
+      "group": "play",
+      "shot": "assets/apps/casalu.webp",
+      "wide": true
+    },
+    {
+      "id": "lenaland",
+      "status": "Live",
+      "icon": "🌈",
+      "iconImg": "lenaland/assets/iconos/icon-192.png",
+      "title": "LénaLand",
+      "description": "Lessons, quizzes and mini-games for primary school children, in four languages.",
+      "tags": [
+        "Kids",
+        "Learning",
+        "PWA"
+      ],
+      "url": "https://oryxen.cloud/lenaland",
+      "ariaLabel": "Open LénaLand, the learning world for children",
+      "group": "play",
+      "shot": "assets/apps/lenaland.webp"
+    },
+    {
+      "id": "mirada",
+      "status": "Experiment",
+      "icon": "👁️",
+      "title": "Mirada",
+      "description": "You blink and the ball jumps. It uses the front camera, and the image stays on your phone.",
+      "tags": [
+        "Game",
+        "Camera"
+      ],
+      "url": "https://oryxen.cloud/mirada/parpadeo.html",
+      "ariaLabel": "Play Mirada, the game you control by blinking",
+      "group": "play",
+      "shot": "assets/apps/mirada.webp"
+    },
+    {
+      "id": "pdf",
+      "status": "Live",
+      "icon": "📄",
+      "iconImg": "assets/icons/pdf.webp",
+      "title": "Oryxen PDF",
+      "description": "Open a PDF, merge or split it, or make one from your photos.",
+      "tags": [
+        "PDF",
+        "Offline"
+      ],
+      "url": "https://oryxen.cloud/Acrobat/",
+      "ariaLabel": "Open Oryxen PDF",
+      "group": "tools",
+      "shot": "assets/apps/pdf.webp"
     },
     {
       "id": "wash",
       "status": "Live",
       "icon": "🧹",
       "title": "Wash",
-      "description": "La Lavadora de Datos — detect and mask PII & PCI data with reversible tokens. Sanitize sensitive text locally before sharing it with AI, then restore the originals.",
-      "tags": ["Privacy", "DLP", "Data Sanitizer", "JavaScript"],
+      "description": "Hides names, emails and card numbers before you paste text into an AI, then puts them back. Nothing leaves your browser.",
+      "tags": [
+        "Privacy",
+        "AI",
+        "Offline"
+      ],
       "url": "https://oryxen.cloud/wash/",
-      "ariaLabel": "Visit Wash — Data Sanitizer"
+      "ariaLabel": "Open Wash, the data washer",
+      "iconImg": "wash/src/assets/favicon.svg",
+      "group": "tools",
+      "shot": "assets/products/wash.webp"
+    },
+    {
+      "id": "mykit",
+      "status": "Live",
+      "icon": "🧰",
+      "iconImg": "mykit/icon-192.png",
+      "title": "MyKit",
+      "description": "Notes, scans, spending and files in one private place. You can try it as a guest.",
+      "tags": [
+        "Workspace",
+        "PWA"
+      ],
+      "url": "https://oryxen.cloud/mykit/",
+      "ariaLabel": "Open MyKit, a personal workspace",
+      "group": "tools",
+      "shot": "assets/apps/mykit.webp"
+    },
+    {
+      "id": "pulse",
+      "status": "Live",
+      "icon": "🎵",
+      "iconImg": "pulse/icons/icon-192.png",
+      "title": "Pulse",
+      "description": "A music player organised by mood and tempo, from sleep to gym.",
+      "tags": [
+        "Music",
+        "PWA"
+      ],
+      "url": "https://oryxen.cloud/pulse",
+      "ariaLabel": "Open Pulse, the music player",
+      "group": "tools",
+      "shot": "assets/products/pulse.webp"
     },
     {
       "id": "pilot",
       "status": "Live",
       "icon": "✈️",
-      "iconImg": "https://oryxen.cloud/pilot/favicon.ico",
+      "iconImg": "pilot/icon-192.png",
       "title": "Pilot",
-      "description": "MergePilot — streamline your Git merge and review workflow. Navigate branches, resolve conflicts, and land changes with confidence.",
-      "tags": ["Git", "Developer Tools", "Workflow", "JavaScript"],
+      "description": "Compares and merges spreadsheets. It finds added, changed and duplicate rows, then exports an Excel file.",
+      "tags": [
+        "Spreadsheets",
+        "Excel",
+        "Offline"
+      ],
       "url": "https://oryxen.cloud/pilot/",
-      "ariaLabel": "Visit Pilot — Git Merge Tool"
+      "ariaLabel": "Open Pilot, the spreadsheet merger",
+      "group": "tools",
+      "shot": "assets/apps/pilot.webp",
+      "wide": true
     },
     {
-      "id": "flowlyne",
-      "status": "Live",
-      "icon": "🎮",
-      "iconImg": "https://oryxen.cloud/Flowlyne/favicon.ico",
-      "title": "Flowlyne",
-      "description": "A fun, all-ages game playable in the browser. Jump in solo or with friends — no installs, no accounts, just play.",
-      "tags": ["Game", "All Ages", "Interactive", "JavaScript"],
-      "url": "https://oryxen.cloud/Flowlyne/",
-      "ariaLabel": "Visit Flowlyne — All-Ages Browser Game"
+      "id": "bot",
+      "status": "By request",
+      "icon": "🤖",
+      "title": "Bot",
+      "description": "An assistant inside ServiceNow. It drafts emails, writes work notes, sets reminders and fills PDF forms from the open ticket.",
+      "tags": [
+        "ServiceNow",
+        "Automation",
+        "Bookmarklet",
+        "JavaScript"
+      ],
+      "url": "https://oryxen.cloud/bot/",
+      "ariaLabel": "Visit Bot — ServiceNow assistant",
+      "iconImg": "assets/products/bot.svg",
+      "group": "tools",
+      "shot": "assets/apps/bot.webp",
+      "wide": true
     },
     {
-      "id": "lenaland",
-      "status": "Live",
-      "icon": "🌈",
-      "iconImg": "https://oryxen.cloud/lenaland/favicon.ico",
-      "title": "LénaLand",
-      "description": "An enchanted world where kids explore, discover and play. A full creative universe built around Léna's adventures.",
-      "tags": ["Kids", "Interactive", "JavaScript", "PWA"],
-      "url": "https://oryxen.cloud/lenaland",
-      "ariaLabel": "Visit LénaLand — Kids Interactive World"
+      "id": "themes",
+      "status": "Preview",
+      "icon": "🎨",
+      "iconImg": "themes/img/chicha/icon-telefono.webp",
+      "title": "Themes",
+      "description": "Eight original icon and theme collections for Android, Samsung and Huawei phones. Try them on an interactive phone and take the free wallpapers.",
+      "tags": [
+        "Design",
+        "Icons",
+        "Android",
+        "Themes"
+      ],
+      "url": "https://oryxen.cloud/themes/",
+      "ariaLabel": "Visit Themes — icon and theme collections"
     }
   ]
 }
