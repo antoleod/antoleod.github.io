@@ -2,7 +2,7 @@
 
 ## Overview
 
-Tu nuevo admin panel permite gestionar todo el contenido de **oryxen.tech** sin tocar código.
+Tu nuevo admin panel permite gestionar todo el contenido de **oryxen.cloud** sin tocar código.
 
 ## Architecture
 
@@ -26,7 +26,7 @@ admin/
 ### 1. Acceder al Admin Panel
 
 ```
-https://oryxen.tech/admin/
+https://oryxen.cloud/admin/
 ```
 
 **Contraseña**: La primera vez que accedas, ingresa una contraseña nueva (mínimo 12 caracteres) para configurar el panel.
@@ -165,7 +165,7 @@ Para que sea permanente en producción, necesitas:
 1. Abre admin → Login
 2. Edita proyecto / añade repo
 3. Click Save
-4. Verifica en otra pestaña (oryxen.tech)
+4. Verifica en otra pestaña (oryxen.cloud)
 5. Tab Tools → Export Data
 6. Commit a Git: git add . && git commit -m "Update projects"
 7. Push a main

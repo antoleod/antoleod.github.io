@@ -66,6 +66,6 @@ jobs:
           external_repository: antoleod/oryxen.tech
           publish_branch: gh-pages
           publish_dir: ./dist
-          cname: oryxen.tech
+          cname: oryxen.cloud
           commit_message: "deploy: ${{ github.sha }}"
           force_orphan: true

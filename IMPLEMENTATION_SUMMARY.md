@@ -2,7 +2,7 @@
 
 ## ✅ Qué se implementó
 
-Se refactorizó **oryxen.tech** de un diseño monolítico a una **arquitectura data-driven** con admin panel funcional.
+Se refactorizó **oryxen.cloud** de un diseño monolítico a una **arquitectura data-driven** con admin panel funcional.
 
 ---
 

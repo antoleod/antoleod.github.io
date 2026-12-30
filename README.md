@@ -1,6 +1,6 @@
 # Oryxen Labs
 
-Oryxen Labs is a Belgium-based software studio focused on automation, internal tools, web software, and workflow modernization. The production site for this repository is [oryxen.tech](https://oryxen.tech/).
+Oryxen Labs is a Belgium-based software studio focused on automation, internal tools, web software, and workflow modernization. The production site for this repository is [oryxen.cloud](https://oryxen.cloud/).
 
 ## Related tools and research
 
@@ -10,10 +10,10 @@ For experiments involving machine-to-machine automation and agent identity, I am
 
 This repository also hosts independently written technical field notes. They are meant to be critical, source-linked explanations rather than endorsements.
 
-- [RustChain vs Bitcoin: what should mining reward?](https://oryxen.tech/notes/rustchain-vs-bitcoin.html)
-- [RustChain vs Filecoin: age of hardware vs storage capacity](https://oryxen.tech/notes/rustchain-vs-filecoin.html)
+- [RustChain vs Bitcoin: what should mining reward?](https://oryxen.cloud/notes/rustchain-vs-bitcoin.html)
+- [RustChain vs Filecoin: age of hardware vs storage capacity](https://oryxen.cloud/notes/rustchain-vs-filecoin.html)
 
 ## Links
 
-- Website: https://oryxen.tech/
+- Website: https://oryxen.cloud/
 - GitHub: https://github.com/antoleod
