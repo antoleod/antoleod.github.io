@@ -95,7 +95,7 @@
         "Learning",
         "PWA"
       ],
-      "url": "https://oryxen.cloud/lenaland",
+      "url": "https://oryxen.cloud/lenaland/",
       "ariaLabel": "Open LénaLand, the learning world for children",
       "group": "play",
       "shot": "assets/apps/lenaland.webp"
@@ -175,7 +175,7 @@
         "Music",
         "PWA"
       ],
-      "url": "https://oryxen.cloud/pulse",
+      "url": "https://oryxen.cloud/pulse/",
       "ariaLabel": "Open Pulse, the music player",
       "group": "tools",
       "shot": "assets/products/pulse.webp"
