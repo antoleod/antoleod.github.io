@@ -129,6 +129,7 @@ main:focus{outline:0;}
 .steps li{counter-increment:s;}
 .steps li::before{content:counter(s);display:block;font:700 3.5rem/1 "Funnel Display",system-ui,sans-serif;color:var(--violet);margin-bottom:.75rem;}
 .steps p{color:var(--soft);margin-top:.3rem;}
+.steps__next{margin-top:2.25rem;}
 
 .talk{background:#5a2a82;color:#fff;padding-block:clamp(4rem,8vw,7rem);}
 .talk p{font-size:1.1875rem;margin:1rem 0 1.75rem;}
@@ -157,12 +158,13 @@ main:focus{outline:0;}
   .phone__home{bottom:auto;height:31rem;}
   .phone__home a img{width:4rem;height:4rem;}
   .hero__below{position:relative;background:var(--hill);margin-inline:-1.25rem;padding:1.25rem 1.25rem 0;}
-  .looks>div{flex-wrap:nowrap;overflow-x:auto;margin-inline:-1.25rem;padding:.35rem 1.25rem .75rem;scrollbar-width:none;}
+  .looks>div{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem .5rem;padding:.35rem 0 .75rem;}
   .hill{height:17rem;}
   .lead,.steps{grid-template-columns:1fr;}
   .steps li{display:grid;grid-template-columns:3.25rem 1fr;}
   .steps li::before{grid-row:span 2;font-size:2.75rem;}
   .foot .wrap{grid-template-columns:1fr 1fr;}
+  .foot li a{padding-block:.55rem;}
   .foot .wrap>:first-child{grid-column:1/-1;}
 }
 @media (max-width:600px){
