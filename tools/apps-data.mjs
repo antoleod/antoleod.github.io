@@ -1,5 +1,6 @@
 // One entry per app. `node tools/build-apps.mjs` turns this list into /apps/<id>/index.html.
 // alone: the app needs its own page (EPSO Coach stores data in a way browsers block inside a frame).
+// login: on a phone the app opens at its own address, because signing in can fail inside a frame.
 // stage: how the app is shown (side, mirror, centre, deck, table, wide). apk.url: leave null until the file is public.
 const LOCAL = 'Saved only in this browser.';
 const SIDE = 'Installed from a file, outside Google Play. Android will ask you to allow it.';
@@ -19,13 +20,13 @@ export const apps = [
   { id: 'casalu', name: 'Casalu', group: 'play', status: 'Early version', path: '/casalu/', stage: 'deck', screen: [844, 390], font: 'baloo-2', size: 1.25,
     c: ['#ffc98a', '#4a2412', '#a3321b', '#ffffff'], line: 'A dolls’ house where the story is yours.', text: 'Dress the characters, move the furniture and change rooms. There is nothing to win and no timer.',
     facts: [['For', 'Young children. On a phone, turn it sideways.'], ['Account', 'None. There are no ads either.'], ['Your data', LOCAL]] },
-  { id: 'lenaland', name: 'LénaLand', group: 'play', status: 'Live', path: '/lenaland/', stage: 'mirror', font: 'lilita-one', size: 1.15,
+  { id: 'lenaland', name: 'LénaLand', group: 'play', status: 'Live', path: '/lenaland/', login: true, stage: 'mirror', font: 'lilita-one', size: 1.15,
     c: ['#bfe3ff', '#13256b', '#c92a67', '#ffffff'], line: 'Ten minutes of school that feel like play.', text: 'Lessons, quizzes and mini-games for primary school children, in French, Dutch, English and Spanish.',
     facts: [['For', 'Primary school children, with a grown-up nearby.'], ['Account', 'Optional. It keeps progress across devices.'], ['Your data', 'Some lessons link to YouTube and other school sites, which follow their own rules.']] },
   { id: 'mirada', name: 'Mirada', group: 'play', status: 'Experiment', path: '/mirada/parpadeo.html', stage: 'centre', allow: 'camera', font: 'sora', size: 1.05,
     c: ['#8792ff', '#0a0f2a', '#0a0f2a', '#ffffff'], line: 'Blink, and the ball jumps.', text: 'A game without buttons. The front camera watches your eyes, and every blink takes the ball over the next block.',
     facts: [['You need', 'A front camera and a bit of light on your face.'], ['Account', 'Not needed.'], ['Your data', 'The image is read on your device and is never sent. The part that detects faces is downloaded from Google and jsDelivr.']] },
-  { id: 'rayo-postal', name: 'Rayo Postal', group: 'play', status: 'New', path: '/apps/rayo-postal/play/', stage: 'centre', font: 'bungee', size: .84,
+  { id: 'rayo-postal', name: 'Rayo Postal', group: 'play', status: 'New', path: '/apps/rayo-postal/game/', stage: 'centre', font: 'bungee', size: .84,
     c: ['#4cc3f0', '#10264a', '#ffcc1f', '#10264a'], line: 'The post is late. Step on it.', text: 'Hold to charge the van, release, and get the parcels across three islands. Upgrade it between deliveries.',
     facts: [['Controls', 'Touch, or the keyboard on a computer.'], ['Language', 'The web version is in Spanish.'], ['Account', 'Not needed.'], ['Your data', LOCAL], ['Android', 'A 3D version with six islands is being tested.']] },
   { id: 'rift-runner', name: 'Rift Runner', group: 'play', status: 'Android test', stage: 'wide', screen: [1280, 800], shots: 3, font: 'orbitron', size: .86,
@@ -38,13 +39,13 @@ export const apps = [
   { id: 'wash', name: 'Wash', group: 'tools', status: 'Live', path: '/wash/', stage: 'table', screen: [1180, 720], font: 'archivo-black', size: 1.25,
     c: ['#ffe14a', '#14130c', '#14130c', '#ffe14a'], line: 'Clean the text before an AI reads it.', text: 'It covers names, emails and card numbers, and puts them back in the answer.',
     facts: [['Works with', 'Text you paste or import.'], ['Account', 'Not needed.'], ['Your data', 'Everything happens in your browser. Check the result before you share it: a name can slip through.']] },
-  { id: 'mykit', name: 'MyKit', group: 'tools', status: 'Live', path: '/mykit/', stage: 'side', font: 'syne', size: 1.3, small: 1.05, allow: 'camera',
+  { id: 'mykit', name: 'MyKit', group: 'tools', status: 'Live', path: '/mykit/', login: true, stage: 'side', font: 'syne', size: 1.3, small: 1.05, allow: 'camera',
     c: ['#ff8a3d', '#2a0f04', '#2a0f04', '#ffe6d3'], line: 'Everything you empty from your pockets.', text: 'Notes, scans, shopping lists, spending and files in one place. Go in as a guest to look around.',
     facts: [['Account', 'Optional. Choose “Continue as guest” to try it.'], ['Your data', 'As a guest it stays in the browser. With an account it is synced through Google Firebase.']] },
   { id: 'epso-coach', name: 'EPSO Coach', group: 'tools', status: 'Live', path: '/EpsoTrainer/', alone: true, stage: 'mirror', font: 'big-shoulders-display', size: 1.4, privacy: '/EpsoTrainer/privacy',
     c: ['#2f2340', '#ffffff', '#ffc81f', '#2f2340'], line: 'Train for the EU exams, one seat at a time.', text: 'Verbal, numerical and abstract reasoning, EU knowledge and timed mock exams, in four languages.',
     facts: [['Good to know', 'An independent project, not connected to EPSO or the EU.'], ['Account', 'Not needed.'], ['Your data', LOCAL]] },
-  { id: 'don-biberon', name: 'Don Biberon', group: 'tools', status: 'Live', path: '/NewAppLeo/', stage: 'side', font: 'dela-gothic-one', size: .86, small: .74, privacy: '/NewAppLeo/privacy/',
+  { id: 'don-biberon', name: 'Don Biberon', group: 'tools', status: 'Live', path: '/NewAppLeo/', login: true, stage: 'side', font: 'dela-gothic-one', size: .86, small: .74, privacy: '/NewAppLeo/privacy/',
     c: ['#ffd98a', '#1c2333', '#1c2333', '#ffffff'], line: 'In this house, the baby is in charge.', text: 'Note feeds, sleep and nappies with one hand, and see the whole day on one clock. It can be shared by the family.',
     facts: [['Account', 'Optional. Choose “Continue without an account” to try it.'], ['Your data', 'Without an account it stays on the device. With one, it is synced through Google Firebase.'], ['Health', 'It is a diary, not medical advice.']] },
   { id: 'pulse', name: 'Pulse', group: 'tools', status: 'Live', path: '/pulse/', stage: 'centre', font: 'righteous', size: 1.35,

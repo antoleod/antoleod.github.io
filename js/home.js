@@ -41,6 +41,9 @@
 
   function fit() { app.style.setProperty('--fit', app.clientWidth / 390); }
 
+  const slug = link => link.pathname.split('/')[2];
+  const byHash = () => [...board.querySelectorAll('a')].find(a => slug(a) === location.hash.slice(1));
+
   function open(link) {
     opener = link;
     const name = link.dataset.app;
@@ -51,7 +54,7 @@
     frame.title = `${name}, running on the phone`;
     frame.allow = 'autoplay; clipboard-write; fullscreen';
     frame.addEventListener('load', () => frame.classList.add('ready'));
-    frame.src = link.href;
+    frame.src = link.dataset.src;
     app.replaceChildren(wait, frame);
     app.hidden = false;
     board.inert = true;
@@ -62,7 +65,8 @@
       app.animate([{ transform: 'scale(.15)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 260, easing: 'cubic-bezier(.16,1,.3,1)' });
     }
     $('#running-name').textContent = name;
-    $('#go-full').href = link.href;
+    $('#go-full').href = link.dataset.src;
+    history.replaceState(null, '', `#${slug(link)}`); // oryxen.cloud/#letriq while LETRIQ is open
     looks.hidden = true;
     running.hidden = false;
     $('#go-home').focus({ preventScroll: true });
@@ -72,6 +76,7 @@
     if (app.hidden) return;
     app.replaceChildren(); // removes the iframe, which also stops its sound
     app.hidden = true;
+    history.replaceState(null, '', location.pathname);
     board.inert = false;
     running.hidden = true;
     looks.hidden = false;
@@ -88,6 +93,11 @@
   addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   addEventListener('resize', fit);
   wide.addEventListener('change', close);
+  if (wide.matches && byHash()) open(byHash());
+
+  /* ── Addresses used before January 2027 ── */
+  const moved = { '#products': '#apps', '#work': '#themes', '#process': '#start-a-project' }[location.hash];
+  if (moved) location.replace(moved);
 
   /* ── Copy the email address ── */
   $('#copy-email').addEventListener('click', async e => {

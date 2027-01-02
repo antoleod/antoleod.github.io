@@ -56,6 +56,8 @@ h1{font:var(--wt) calc(clamp(2.75rem,6.6vw,6.25rem)*var(--k))/.95 var(--type),"F
 .screen iframe.ready{opacity:1;}
 .wait{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:1rem;background:#0c0814;color:#fff;font-weight:600;}
 .wait img{width:4.5rem;border-radius:1.2rem;}
+.whole{position:fixed;inset:0;z-index:40;background:#0c0814;}
+.whole iframe{width:100%;height:100%;border:0;}
 .device.on .screen{animation:wake .35s ease-out;}
 @keyframes wake{from{filter:brightness(4);transform:scaleY(.02);}to{filter:none;transform:none;}}
 .thumbs{display:flex;gap:.5rem;justify-content:center;margin-top:.9rem;}

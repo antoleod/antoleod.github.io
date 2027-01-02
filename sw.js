@@ -16,7 +16,7 @@ const PRECACHE_URLS = [
   '/css/styles.css',
   '/css/perf.css',
   '/css/home.css?v=12',
-  '/js/home.js?v=10',
+  '/js/home.js?v=11',
   '/js/script.js',
   '/manifest.json',
   '/favicon.ico',
