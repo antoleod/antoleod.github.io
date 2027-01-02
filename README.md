@@ -11,6 +11,15 @@ This repository holds the custom domain, so GitHub Pages serves every other publ
 - Do not create a folder here with the name of an app's repository.
 - `404.html` lists the app names so that an address works whatever its capitals.
 
+## One view per app
+
+Every app has its own view at `/apps/<id>/`: play or open it there, or the Android app when it cannot run in a browser. The pages are generated, so do not edit them by hand.
+
+- Texts, colours, type and layout: `tools/apps-data.mjs`. Background drawings: `tools/motifs.mjs`. Then run `node tools/build-apps.mjs`.
+- Images: `assets/views/<id>.webp` (and `<id>-tall.webp` for phones when the main one is wide), `assets/icons/<id>.webp`, `assets/og/view-<id>.jpg`.
+- An Android app shows a download button once `apk.url` holds a public address. Until then it offers an email.
+- `/apps/rayo-postal/play/` is a copy of `Rayo-Postal.html` from its private repository. Copy it again when the game changes.
+
 ## Rule for every new app: easy to find on Google
 
 Do this before the app is linked from the home page. The source stays in its private repository; the public one only holds the built app.

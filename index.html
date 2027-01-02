@@ -33,7 +33,7 @@
 
   <link rel="preload" href="assets/fonts/funnel-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/funnel-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/home.css?v=11">
+  <link rel="stylesheet" href="css/home.css?v=12">
   <!-- Same saved choice as the other pages; runs before paint so the colours do not flash. -->
   <script>(function(){var t;try{t=localStorage.getItem('oryxen-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')})()</script>
 
@@ -391,6 +391,8 @@
     <ul class="apps" id="apps-play"></ul>
     <h2>Everyday tools</h2>
     <ul class="apps" id="apps-tools"></ul>
+    <h2>Only on Android, still in testing</h2>
+    <ul class="apps" id="apps-android"></ul>
     <noscript><p>The app list needs JavaScript. Every app is also linked at the bottom of the page.</p></noscript>
   </section>
 
@@ -474,24 +476,37 @@
       <div>
         <h3>Games and learning</h3>
         <ul>
-          <li><a href="/Recreo/">Recreo</a></li>
-          <li><a href="/Flowlyne/">Flowlyne</a></li>
-          <li><a href="/LETRIQ/">LETRIQ</a></li>
-          <li><a href="/NumberSnipe/">NumberSnipe</a></li>
-          <li><a href="/casalu/">Casalu</a></li>
-          <li><a href="/lenaland/">LénaLand</a></li>
-          <li><a href="/mirada/parpadeo.html">Mirada</a></li>
+          <li><a href="/apps/recreo/">Recreo</a></li>
+          <li><a href="/apps/flowlyne/">Flowlyne</a></li>
+          <li><a href="/apps/letriq/">LETRIQ</a></li>
+          <li><a href="/apps/numbersnipe/">NumberSnipe</a></li>
+          <li><a href="/apps/rayo-postal/">Rayo Postal</a></li>
+          <li><a href="/apps/casalu/">Casalu</a></li>
+          <li><a href="/apps/lenaland/">LénaLand</a></li>
+          <li><a href="/apps/mirada/">Mirada</a></li>
         </ul>
       </div>
       <div>
         <h3>Everyday tools</h3>
         <ul>
-          <li><a href="/Acrobat/">Oryxen PDF</a></li>
-          <li><a href="/wash/">Wash</a></li>
-          <li><a href="/mykit/">MyKit</a></li>
-          <li><a href="/pulse/">Pulse</a></li>
-          <li><a href="/pilot/">Pilot</a></li>
-          <li><a href="/bot/">Bot</a></li>
+          <li><a href="/apps/pdf/">Oryxen PDF</a></li>
+          <li><a href="/apps/wash/">Wash</a></li>
+          <li><a href="/apps/mykit/">MyKit</a></li>
+          <li><a href="/apps/epso-coach/">EPSO Coach</a></li>
+          <li><a href="/apps/don-biberon/">Don Biberon</a></li>
+          <li><a href="/apps/pulse/">Pulse</a></li>
+          <li><a href="/apps/pilot/">Pilot</a></li>
+          <li><a href="/apps/bot/">Bot</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>On Android</h3>
+        <ul>
+          <li><a href="/apps/lluvia/">Lluvia</a></li>
+          <li><a href="/apps/drycam/">DryCam</a></li>
+          <li><a href="/apps/doblr/">Doblr</a></li>
+          <li><a href="/apps/rift-runner/">Rift Runner</a></li>
+          <li><a href="/apps/drivemind/">DriveMind</a></li>
         </ul>
       </div>
       <div>
@@ -506,7 +521,7 @@
     </div>
   </footer>
 
-  <script src="js/home.js?v=9" defer></script>
+  <script src="js/home.js?v=10" defer></script>
   <script>
     if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   </script>

@@ -12,7 +12,7 @@
         "Family",
         "Multiplayer"
       ],
-      "url": "https://oryxen.cloud/Recreo/",
+      "url": "https://oryxen.cloud/apps/recreo/",
       "ariaLabel": "Play Recreo, games for family and friends",
       "group": "play",
       "shot": "assets/apps/recreo.webp"
@@ -29,7 +29,7 @@
         "Puzzle",
         "Offline"
       ],
-      "url": "https://oryxen.cloud/Flowlyne/",
+      "url": "https://oryxen.cloud/apps/flowlyne/",
       "ariaLabel": "Play Flowlyne, the colour puzzle",
       "group": "play",
       "shot": "assets/apps/flowlyne.webp"
@@ -45,7 +45,7 @@
         "Game",
         "Words"
       ],
-      "url": "https://oryxen.cloud/LETRIQ/",
+      "url": "https://oryxen.cloud/apps/letriq/",
       "ariaLabel": "Play LETRIQ, word and memory puzzles",
       "group": "play",
       "shot": "assets/apps/letriq.webp"
@@ -61,10 +61,24 @@
         "Game",
         "Numbers"
       ],
-      "url": "https://oryxen.cloud/NumberSnipe/",
+      "url": "https://oryxen.cloud/apps/numbersnipe/",
       "ariaLabel": "Play NumberSnipe, the number hunt",
       "group": "play",
       "shot": "assets/apps/numbersnipe.webp"
+    },
+    {
+      "id": "rayo-postal",
+      "status": "New",
+      "icon": "fas fa-truck",
+      "title": "Rayo Postal",
+      "description": "Hold to charge the van, release, and get the parcels across three islands.",
+      "tags": [
+        "Web"
+      ],
+      "url": "https://oryxen.cloud/apps/rayo-postal/",
+      "ariaLabel": "Rayo Postal by Oryxen Labs",
+      "group": "play",
+      "shot": "assets/views/rayo-postal.webp"
     },
     {
       "id": "casalu",
@@ -77,11 +91,10 @@
         "Kids",
         "Game"
       ],
-      "url": "https://oryxen.cloud/casalu/",
+      "url": "https://oryxen.cloud/apps/casalu/",
       "ariaLabel": "Play Casalu, the dolls’ house for children",
       "group": "play",
-      "shot": "assets/apps/casalu.webp",
-      "wide": true
+      "shot": "assets/apps/casalu.webp"
     },
     {
       "id": "lenaland",
@@ -95,7 +108,7 @@
         "Learning",
         "PWA"
       ],
-      "url": "https://oryxen.cloud/lenaland/",
+      "url": "https://oryxen.cloud/apps/lenaland/",
       "ariaLabel": "Open LénaLand, the learning world for children",
       "group": "play",
       "shot": "assets/apps/lenaland.webp"
@@ -110,7 +123,7 @@
         "Game",
         "Camera"
       ],
-      "url": "https://oryxen.cloud/mirada/parpadeo.html",
+      "url": "https://oryxen.cloud/apps/mirada/",
       "ariaLabel": "Play Mirada, the game you control by blinking",
       "group": "play",
       "shot": "assets/apps/mirada.webp"
@@ -126,7 +139,7 @@
         "PDF",
         "Offline"
       ],
-      "url": "https://oryxen.cloud/Acrobat/",
+      "url": "https://oryxen.cloud/apps/pdf/",
       "ariaLabel": "Open Oryxen PDF",
       "group": "tools",
       "shot": "assets/apps/pdf.webp"
@@ -142,7 +155,7 @@
         "AI",
         "Offline"
       ],
-      "url": "https://oryxen.cloud/wash/",
+      "url": "https://oryxen.cloud/apps/wash/",
       "ariaLabel": "Open Wash, the data washer",
       "iconImg": "wash/src/assets/favicon.svg",
       "group": "tools",
@@ -159,10 +172,38 @@
         "Workspace",
         "PWA"
       ],
-      "url": "https://oryxen.cloud/mykit/",
+      "url": "https://oryxen.cloud/apps/mykit/",
       "ariaLabel": "Open MyKit, a personal workspace",
       "group": "tools",
       "shot": "assets/apps/mykit.webp"
+    },
+    {
+      "id": "epso-coach",
+      "status": "Live",
+      "icon": "fas fa-graduation-cap",
+      "title": "EPSO Coach",
+      "description": "Practice and timed mock exams for EU selection tests, in four languages.",
+      "tags": [
+        "Web"
+      ],
+      "url": "https://oryxen.cloud/apps/epso-coach/",
+      "ariaLabel": "EPSO Coach by Oryxen Labs",
+      "group": "tools",
+      "shot": "assets/views/epso-coach.webp"
+    },
+    {
+      "id": "don-biberon",
+      "status": "Live",
+      "icon": "fas fa-baby",
+      "title": "Don Biberon",
+      "description": "A diary for a baby’s feeds, sleep and nappies that the family can share.",
+      "tags": [
+        "Web"
+      ],
+      "url": "https://oryxen.cloud/apps/don-biberon/",
+      "ariaLabel": "Don Biberon by Oryxen Labs",
+      "group": "tools",
+      "shot": "assets/views/don-biberon.webp"
     },
     {
       "id": "pulse",
@@ -175,7 +216,7 @@
         "Music",
         "PWA"
       ],
-      "url": "https://oryxen.cloud/pulse/",
+      "url": "https://oryxen.cloud/apps/pulse/",
       "ariaLabel": "Open Pulse, the music player",
       "group": "tools",
       "shot": "assets/products/pulse.webp"
@@ -192,11 +233,10 @@
         "Excel",
         "Offline"
       ],
-      "url": "https://oryxen.cloud/pilot/",
+      "url": "https://oryxen.cloud/apps/pilot/",
       "ariaLabel": "Open Pilot, the spreadsheet merger",
       "group": "tools",
-      "shot": "assets/apps/pilot.webp",
-      "wide": true
+      "shot": "assets/views/pilot-tall.webp"
     },
     {
       "id": "bot",
@@ -210,12 +250,11 @@
         "Bookmarklet",
         "JavaScript"
       ],
-      "url": "https://oryxen.cloud/bot/",
+      "url": "https://oryxen.cloud/apps/bot/",
       "ariaLabel": "Visit Bot — ServiceNow assistant",
       "iconImg": "assets/products/bot.svg",
       "group": "tools",
-      "shot": "assets/apps/bot.webp",
-      "wide": true
+      "shot": "assets/views/bot-tall.webp"
     },
     {
       "id": "themes",
@@ -232,6 +271,77 @@
       ],
       "url": "https://oryxen.cloud/themes/",
       "ariaLabel": "Visit Themes — icon and theme collections"
+    },
+    {
+      "id": "lluvia",
+      "status": "Test",
+      "icon": "fas fa-mobile-alt",
+      "title": "Lluvia",
+      "description": "A home screen of falling code. Each icon changes colour as you use it.",
+      "tags": [
+        "Android"
+      ],
+      "url": "https://oryxen.cloud/apps/lluvia/",
+      "ariaLabel": "Lluvia by Oryxen Labs",
+      "group": "android",
+      "shot": "assets/views/lluvia.webp"
+    },
+    {
+      "id": "drycam",
+      "status": "Test",
+      "icon": "fas fa-mobile-alt",
+      "title": "DryCam",
+      "description": "A camera that ignores drops of water and works with the volume buttons.",
+      "tags": [
+        "Android"
+      ],
+      "url": "https://oryxen.cloud/apps/drycam/",
+      "ariaLabel": "DryCam by Oryxen Labs",
+      "group": "android",
+      "shot": "assets/views/drycam.webp"
+    },
+    {
+      "id": "doblr",
+      "status": "Test",
+      "icon": "fas fa-mobile-alt",
+      "title": "Doblr",
+      "description": "A GPS simulator that drives real routes, for developers testing their own apps.",
+      "tags": [
+        "Android"
+      ],
+      "url": "https://oryxen.cloud/apps/doblr/",
+      "ariaLabel": "Doblr by Oryxen Labs",
+      "group": "android",
+      "shot": "assets/views/doblr.webp"
+    },
+    {
+      "id": "rift-runner",
+      "status": "Test",
+      "icon": "fas fa-mobile-alt",
+      "title": "Rift Runner",
+      "description": "Dodge and strike in time with the music. Four levels so far.",
+      "tags": [
+        "Android"
+      ],
+      "url": "https://oryxen.cloud/apps/rift-runner/",
+      "ariaLabel": "Rift Runner by Oryxen Labs",
+      "group": "android",
+      "shot": "assets/views/rift-runner.webp"
+    },
+    {
+      "id": "drivemind",
+      "status": "Test",
+      "icon": "fas fa-mobile-alt",
+      "title": "DriveMind",
+      "description": "Say it while you drive, and it reminds you at the right place.",
+      "tags": [
+        "Android"
+      ],
+      "url": "https://oryxen.cloud/apps/drivemind/",
+      "ariaLabel": "DriveMind by Oryxen Labs",
+      "group": "android",
+      "shot": "assets/views/drivemind.webp",
+      "wide": true
     }
   ]
 }

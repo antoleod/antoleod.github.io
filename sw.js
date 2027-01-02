@@ -5,7 +5,7 @@
    no user sessions to disrupt, always want latest assets.
    ============================================================ */
 
-const CACHE_NAME = 'oryxen-v12';
+const CACHE_NAME = 'oryxen-v13';
 
 const PRECACHE_URLS = [
   '/',
@@ -15,13 +15,13 @@ const PRECACHE_URLS = [
   '/privacy.html',
   '/css/styles.css',
   '/css/perf.css',
-  '/css/home.css?v=11',
-  '/js/home.js?v=9',
+  '/css/home.css?v=12',
+  '/js/home.js?v=10',
   '/js/script.js',
   '/manifest.json',
   '/favicon.ico',
   '/icon.svg',
-  '/data/projects.json?v=9',
+  '/data/projects.json?v=10',
 ];
 
 /* ── Install: precache static shell (resilient — one miss won't abort install) ── */

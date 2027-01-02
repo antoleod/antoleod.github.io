@@ -127,13 +127,13 @@
     li.append(a);
     return li;
   }
-  const play = $('#apps-play'), tools = $('#apps-tools');
-  fetch('data/projects.json?v=9').then(r => {
+  const play = $('#apps-play'), tools = $('#apps-tools'), android = $('#apps-android');
+  fetch('data/projects.json?v=10').then(r => {
     if (!r.ok) throw new Error(`projects.json: ${r.status}`);
     return r.json();
   }).then(({ products }) => {
     // Themes have their own section further down.
-    products.filter(p => p.id !== 'themes').forEach(p => (p.group === 'play' ? play : tools).append(card(p)));
+    products.filter(p => p.id !== 'themes').forEach(p => ({ play, android }[p.group] || tools).append(card(p)));
   }).catch(err => {
     console.error(err);
     play.append(el('li', 'wide', 'The app list did not load. Refresh the page, or use the links at the bottom.'));
