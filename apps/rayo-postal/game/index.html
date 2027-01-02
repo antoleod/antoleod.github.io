@@ -864,7 +864,9 @@ function guide(){
  label('Teclado · Espacio para lanzar',0,t+534,16,'#446078',inside);
  label('Izquierda, arriba o derecha · P para pausar',0,t+561,15,'#446078',inside);
  if(!model.persist)label('El navegador no permite guardar.',0,t+590,15,'#b43d25',inside);
- button('back','Entendido',0,t+634,inside,58,'yellow')
+ const k=model.cuenta?.256:0,w=k?inside*.475:inside;
+ if(k)button('cuenta',model.cuenta,-inside*k,t+634,w,58,'ivory','',19);
+ button('back','Entendido',inside*k,t+634,w,58,'yellow')
 }
 function pause(){
  let t=title('En pausa',model.route.name+'   ·   '+Math.floor(model.run.s)+' m',488);
@@ -980,6 +982,7 @@ function act(id){
  }else if(id.startsWith('map')){
   const n=Number(id[3]);if(n>=0&&n<=p.unlocked){m.n=n;save();set('home')}
  }else if(['shop','help','routes'].includes(id)){prev=m.screen;set(id)}
+ else if(id==='cuenta')abreCuenta?.();
  else if(id==='back')set(prev);
  else if(id==='resume'&&m.screen==='pause')set('drive');
  else if(id==='pause'&&m.screen==='drive')set('pause');
@@ -1057,7 +1060,18 @@ function tick(ms){
  if(dirty||m.screen==='drive'||m.hold||(m.screen==='home'&&m.time-lastPaint>=.033))draw();
  requestAnimationFrame(tick)
 }
+// La cuenta es opcional y va en un módulo aparte. Sin él, sin conexión o abierto desde el disco, el juego es el mismo.
+let abreCuenta=null;
+function conecta(modulo){
+ abreCuenta=modulo.conecta({
+  lee:()=>p,
+  pon:perfil=>{Object.assign(p,Engine.load(perfil));m.n=Math.min(m.n,p.unlocked);save();sig='';dirty=true},
+  quieto:()=>!m.hold&&m.screen!=='drive'&&m.screen!=='pause',
+  cambia:unida=>{m.cuenta=unida?'Tu cuenta':'Cuenta';sig='';dirty=true}
+ })
+}
 resize();save();set('home');
+if(typeof location==='object'&&(location.protocol==='https:'||location.hostname==='localhost'))import('./cuenta/cuenta.js').then(conecta).catch(()=>{});
 if(document.fonts)document.fonts.load('bold 22px Postal').then(()=>{dirty=true}).catch(()=>{});
 requestAnimationFrame(tick);
 })();
