@@ -197,8 +197,8 @@
       
       const mailSubject = encodeURIComponent(subject || `[Oryxen Labs] Message from ${name}`);
       const body        = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
-      window.location.href = `mailto:jdioses@outlook.be?subject=${mailSubject}&body=${body}`;
-      showStatus('info', 'Opening your email client… If nothing happens, <a href="mailto:jdioses@outlook.be" style="color:inherit;text-decoration:underline">email us directly</a>.');
+      window.location.href = `mailto:contact@oryxen.cloud?subject=${mailSubject}&body=${body}`;
+      showStatus('info', 'Opening your email client… If nothing happens, <a href="mailto:contact@oryxen.cloud" style="color:inherit;text-decoration:underline">email us directly</a>.');
       
       setTimeout(() => {
         if (submitBtn) {
