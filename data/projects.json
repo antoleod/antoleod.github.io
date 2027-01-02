@@ -129,6 +129,22 @@
       "shot": "assets/apps/mirada.webp"
     },
     {
+      "id": "invoice",
+      "status": "New",
+      "icon": "🧾",
+      "iconImg": "assets/icons/invoice.webp",
+      "title": "Oryxen Invoice",
+      "description": "Make invoices in four languages, keep your clients, and download a PDF or an Excel file.",
+      "tags": [
+        "Invoices",
+        "Offline"
+      ],
+      "url": "https://oryxen.cloud/apps/invoice/",
+      "ariaLabel": "Open Oryxen Invoice",
+      "group": "tools",
+      "shot": "assets/apps/invoice.webp"
+    },
+    {
       "id": "pdf",
       "status": "Live",
       "icon": "📄",

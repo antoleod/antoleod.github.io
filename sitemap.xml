@@ -142,6 +142,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://oryxen.cloud/apps/invoice/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oryxen.cloud/forma-facturas-dist/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://oryxen.cloud/apps/pdf/</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
