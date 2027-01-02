@@ -33,7 +33,7 @@
 
   <link rel="preload" href="assets/fonts/funnel-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/funnel-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/home.css?v=11">
+  <link rel="stylesheet" href="css/home.css?v=12">
   <!-- Same saved choice as the other pages; runs before paint so the colours do not flash. -->
   <script>(function(){var t;try{t=localStorage.getItem('oryxen-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')})()</script>
 
@@ -322,8 +322,8 @@
     <header class="top wrap">
       <a class="brand" href="/" aria-label="Oryxen Labs, home"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#6d28d9"/><circle cx="50" cy="50" r="26" fill="none" stroke="#fff" stroke-width="8.5"/><path d="M40 64 60 36" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Oryxen Labs</span></a>
       <nav aria-label="Main">
-        <a href="#products">Apps</a>
-        <a href="#work">Themes</a>
+        <a href="#apps">Apps</a>
+        <a href="#themes">Themes</a>
         <a href="#contact">Contact</a>
       </nav>
       <button type="button" class="mode" id="mode" aria-label="Switch between light and dark">
@@ -336,8 +336,8 @@
         <h1>Apps and tools you can open <span>right now.</span></h1>
         <p>Oryxen Labs is a small software studio in Belgium. Choose an app on the phone and it starts. There is nothing to install.</p>
         <div class="acts">
-          <a class="btn" href="#products">See all the apps</a>
-          <a class="btn btn--line" href="#process">Start a project</a>
+          <a class="btn" href="#apps">See all the apps</a>
+          <a class="btn btn--line" href="#start-a-project">Start a project</a>
         </div>
       </div>
 
@@ -347,15 +347,15 @@
           <div class="phone__home" id="springboard">
             <p class="clock" id="clock" aria-hidden="true"></p>
             <ul>
-              <li><a href="/Recreo/" data-app="Recreo"><img src="assets/icons/recreo.webp" alt="" width="64" height="64"><span>Recreo</span></a></li>
-              <li><a href="Flowlyne/" data-app="Flowlyne"><img src="assets/icons/flowlyne.webp" alt="" width="64" height="64"><span>Flowlyne</span></a></li>
-              <li><a href="/LETRIQ/" data-app="LETRIQ"><img src="assets/icons/letriq.webp" alt="" width="64" height="64"><span>LETRIQ</span></a></li>
-              <li><a href="/NumberSnipe/" data-app="NumberSnipe"><img src="assets/icons/numbersnipe.webp" alt="" width="64" height="64"><span>NumberSnipe</span></a></li>
-              <li><a href="lenaland/" data-app="LénaLand"><img src="assets/icons/lenaland.webp" alt="" width="64" height="64"><span>LénaLand</span></a></li>
-              <li><a href="pulse/" data-app="Pulse"><img src="assets/icons/pulse.webp" alt="" width="64" height="64"><span>Pulse</span></a></li>
-              <li><a href="/Acrobat/" data-app="Oryxen PDF"><img src="assets/icons/pdf.webp" alt="" width="64" height="64"><span>Oryxen PDF</span></a></li>
-              <li><a href="wash/" data-app="Wash"><img src="wash/src/assets/favicon.svg" alt="" width="64" height="64"><span>Wash</span></a></li>
-              <li><a href="mykit/" data-app="MyKit"><img src="assets/icons/mykit.webp" alt="" width="64" height="64"><span>MyKit</span></a></li>
+              <li><a href="/apps/recreo/play/" data-src="/Recreo/" data-app="Recreo"><img src="assets/icons/recreo.webp" alt="" width="64" height="64"><span>Recreo</span></a></li>
+              <li><a href="/apps/flowlyne/play/" data-src="/Flowlyne/" data-app="Flowlyne"><img src="assets/icons/flowlyne.webp" alt="" width="64" height="64"><span>Flowlyne</span></a></li>
+              <li><a href="/apps/letriq/play/" data-src="/LETRIQ/" data-app="LETRIQ"><img src="assets/icons/letriq.webp" alt="" width="64" height="64"><span>LETRIQ</span></a></li>
+              <li><a href="/apps/numbersnipe/play/" data-src="/NumberSnipe/" data-app="NumberSnipe"><img src="assets/icons/numbersnipe.webp" alt="" width="64" height="64"><span>NumberSnipe</span></a></li>
+              <li><a href="/apps/lenaland/play/" data-src="/lenaland/" data-app="LénaLand"><img src="assets/icons/lenaland.webp" alt="" width="64" height="64"><span>LénaLand</span></a></li>
+              <li><a href="/apps/pulse/open/" data-src="/pulse/" data-app="Pulse"><img src="assets/icons/pulse.webp" alt="" width="64" height="64"><span>Pulse</span></a></li>
+              <li><a href="/apps/pdf/open/" data-src="/Acrobat/" data-app="Oryxen PDF"><img src="assets/icons/pdf.webp" alt="" width="64" height="64"><span>Oryxen PDF</span></a></li>
+              <li><a href="/apps/wash/open/" data-src="/wash/" data-app="Wash"><img src="wash/src/assets/favicon.svg" alt="" width="64" height="64"><span>Wash</span></a></li>
+              <li><a href="/apps/mykit/open/" data-src="/mykit/" data-app="MyKit"><img src="assets/icons/mykit.webp" alt="" width="64" height="64"><span>MyKit</span></a></li>
             </ul>
           </div>
           <div class="phone__app" id="app" hidden></div>
@@ -386,15 +386,17 @@
     <svg class="hill" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="hill__far" d="M0 96C200 30 420 6 660 44s520 40 780-36V220H0Z"/><path class="hill__mid" d="M0 52C180 40 400-10 640 46s560 86 800 4V220H0Z"/><path d="M0 70C230-20 420 10 700 80s520 70 740-20V220H0Z"/></svg>
   </div>
 
-  <section class="wrap part" id="products">
+  <section class="wrap part" id="apps">
     <h2>Games and learning</h2>
     <ul class="apps" id="apps-play"></ul>
     <h2>Everyday tools</h2>
     <ul class="apps" id="apps-tools"></ul>
+    <h2>Only on Android, still in testing</h2>
+    <ul class="apps" id="apps-android"></ul>
     <noscript><p>The app list needs JavaScript. Every app is also linked at the bottom of the page.</p></noscript>
   </section>
 
-  <section class="part themes" id="work">
+  <section class="part themes" id="themes">
     <div class="wrap">
       <div class="lead">
         <h2>Phone themes drawn from scratch</h2>
@@ -440,7 +442,7 @@
     </div>
   </section>
 
-  <section class="wrap part" id="process">
+  <section class="wrap part" id="start-a-project">
     <div class="lead">
       <h2>Need something built?</h2>
       <p>You talk directly to the person who writes the code. Typical projects take 4 to 8 weeks, on the web or on Android.</p>
@@ -474,24 +476,37 @@
       <div>
         <h3>Games and learning</h3>
         <ul>
-          <li><a href="/Recreo/">Recreo</a></li>
-          <li><a href="/Flowlyne/">Flowlyne</a></li>
-          <li><a href="/LETRIQ/">LETRIQ</a></li>
-          <li><a href="/NumberSnipe/">NumberSnipe</a></li>
-          <li><a href="/casalu/">Casalu</a></li>
-          <li><a href="/lenaland/">LénaLand</a></li>
-          <li><a href="/mirada/parpadeo.html">Mirada</a></li>
+          <li><a href="/apps/recreo/">Recreo</a></li>
+          <li><a href="/apps/flowlyne/">Flowlyne</a></li>
+          <li><a href="/apps/letriq/">LETRIQ</a></li>
+          <li><a href="/apps/numbersnipe/">NumberSnipe</a></li>
+          <li><a href="/apps/rayo-postal/">Rayo Postal</a></li>
+          <li><a href="/apps/casalu/">Casalu</a></li>
+          <li><a href="/apps/lenaland/">LénaLand</a></li>
+          <li><a href="/apps/mirada/">Mirada</a></li>
         </ul>
       </div>
       <div>
         <h3>Everyday tools</h3>
         <ul>
-          <li><a href="/Acrobat/">Oryxen PDF</a></li>
-          <li><a href="/wash/">Wash</a></li>
-          <li><a href="/mykit/">MyKit</a></li>
-          <li><a href="/pulse/">Pulse</a></li>
-          <li><a href="/pilot/">Pilot</a></li>
-          <li><a href="/bot/">Bot</a></li>
+          <li><a href="/apps/pdf/">Oryxen PDF</a></li>
+          <li><a href="/apps/wash/">Wash</a></li>
+          <li><a href="/apps/mykit/">MyKit</a></li>
+          <li><a href="/apps/epso-coach/">EPSO Coach</a></li>
+          <li><a href="/apps/don-biberon/">Don Biberon</a></li>
+          <li><a href="/apps/pulse/">Pulse</a></li>
+          <li><a href="/apps/pilot/">Pilot</a></li>
+          <li><a href="/apps/bot/">Bot</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>On Android</h3>
+        <ul>
+          <li><a href="/apps/lluvia/">Lluvia</a></li>
+          <li><a href="/apps/drycam/">DryCam</a></li>
+          <li><a href="/apps/doblr/">Doblr</a></li>
+          <li><a href="/apps/rift-runner/">Rift Runner</a></li>
+          <li><a href="/apps/drivemind/">DriveMind</a></li>
         </ul>
       </div>
       <div>
@@ -506,7 +521,7 @@
     </div>
   </footer>
 
-  <script src="js/home.js?v=9" defer></script>
+  <script src="js/home.js?v=11" defer></script>
   <script>
     if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   </script>

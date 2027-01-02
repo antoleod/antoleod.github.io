@@ -41,6 +41,9 @@
 
   function fit() { app.style.setProperty('--fit', app.clientWidth / 390); }
 
+  const slug = link => link.pathname.split('/')[2];
+  const byHash = () => [...board.querySelectorAll('a')].find(a => slug(a) === location.hash.slice(1));
+
   function open(link) {
     opener = link;
     const name = link.dataset.app;
@@ -51,7 +54,7 @@
     frame.title = `${name}, running on the phone`;
     frame.allow = 'autoplay; clipboard-write; fullscreen';
     frame.addEventListener('load', () => frame.classList.add('ready'));
-    frame.src = link.href;
+    frame.src = link.dataset.src;
     app.replaceChildren(wait, frame);
     app.hidden = false;
     board.inert = true;
@@ -62,7 +65,8 @@
       app.animate([{ transform: 'scale(.15)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 260, easing: 'cubic-bezier(.16,1,.3,1)' });
     }
     $('#running-name').textContent = name;
-    $('#go-full').href = link.href;
+    $('#go-full').href = link.dataset.src;
+    history.replaceState(null, '', `#${slug(link)}`); // oryxen.cloud/#letriq while LETRIQ is open
     looks.hidden = true;
     running.hidden = false;
     $('#go-home').focus({ preventScroll: true });
@@ -72,6 +76,7 @@
     if (app.hidden) return;
     app.replaceChildren(); // removes the iframe, which also stops its sound
     app.hidden = true;
+    history.replaceState(null, '', location.pathname);
     board.inert = false;
     running.hidden = true;
     looks.hidden = false;
@@ -88,6 +93,11 @@
   addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   addEventListener('resize', fit);
   wide.addEventListener('change', close);
+  if (wide.matches && byHash()) open(byHash());
+
+  /* ── Addresses used before January 2027 ── */
+  const moved = { '#products': '#apps', '#work': '#themes', '#process': '#start-a-project' }[location.hash];
+  if (moved) location.replace(moved);
 
   /* ── Copy the email address ── */
   $('#copy-email').addEventListener('click', async e => {
@@ -127,13 +137,13 @@
     li.append(a);
     return li;
   }
-  const play = $('#apps-play'), tools = $('#apps-tools');
-  fetch('data/projects.json?v=9').then(r => {
+  const play = $('#apps-play'), tools = $('#apps-tools'), android = $('#apps-android');
+  fetch('data/projects.json?v=10').then(r => {
     if (!r.ok) throw new Error(`projects.json: ${r.status}`);
     return r.json();
   }).then(({ products }) => {
     // Themes have their own section further down.
-    products.filter(p => p.id !== 'themes').forEach(p => (p.group === 'play' ? play : tools).append(card(p)));
+    products.filter(p => p.id !== 'themes').forEach(p => ({ play, android }[p.group] || tools).append(card(p)));
   }).catch(err => {
     console.error(err);
     play.append(el('li', 'wide', 'The app list did not load. Refresh the page, or use the links at the bottom.'));
