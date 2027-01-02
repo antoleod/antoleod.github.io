@@ -2,9 +2,10 @@
 // The home page has its own list in /data/projects.json: add new apps there too.
 // Run: node tools/build-apps.mjs
 import { mkdirSync, writeFileSync, existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { apps } from './apps-data.mjs';
 import { motif } from './motifs.mjs';
-const root = new URL('..', import.meta.url).pathname, V = 2;
+const root = fileURLToPath(new URL('..', import.meta.url)), V = 2;
 const weight = { 'fredoka': 700, 'baloo-2': 800, 'unbounded': 700, 'sora': 800, 'bricolage-grotesque': 800, 'syne': 800, 'big-shoulders-display': 800, 'space-grotesk': 700, 'rajdhani': 700, 'chakra-petch': 700, 'orbitron': 800 };
 const e = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const mark = '<svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#6d28d9"/><circle cx="50" cy="50" r="26" fill="none" stroke="#fff" stroke-width="8.5"/><path d="M40 64 60 36" stroke="#fff" stroke-width="8.5" stroke-linecap="round"/></svg>';
@@ -18,7 +19,7 @@ apps.forEach((a, i) => {
   const [lw, lh] = a.screen || [390, 810], w = weight[a.font] || 400, play = a.group === 'play';
   const url = `https://oryxen.cloud/apps/${a.id}/`, desc = `${a.line} ${a.text}`;
   const shot = n => `/assets/views/${a.id}${n ? '-' + (n + 1) : ''}.webp`;
-  const mail = s => `mailto:jdioses@outlook.be?subject=${encodeURIComponent(s)}`;
+  const mail = s => `mailto:support@oryxen.cloud?subject=${encodeURIComponent(s)}`;
   const tall = existsSync(`${root}assets/views/${a.id}-tall.webp`), acts = [];
   if (a.info) acts.push(`<a class="btn btn--go" href="${mail('Access to Bot')}">Ask for access</a>`, `<a class="btn" href="${a.path}">See how it works</a>`);
   else if (a.alone) acts.push(`<a class="btn btn--go" href="${a.path}">Open ${a.name}</a>`);
@@ -79,7 +80,7 @@ apps.forEach((a, i) => {
           <h2 id="facts-h">About ${a.name}</h2>
           <button type="button" class="shut" aria-label="Close details">${I.x}</button>
           <dl>${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
-          <p><a href="${a.privacy || '/privacy.html'}">Privacy policy</a></p>
+          <p><a href="${a.privacy || '/privacy.html'}">Privacy policy</a> · <a href="${mail(`Help with ${a.name}`)}">Support</a></p>
         </section>
       </div>
     </div>
